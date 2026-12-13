@@ -1,7 +1,7 @@
 {
-  "contributions_year": 2442,
-  "contributions_total": 3038,
-  "streak_current": 17,
+  "contributions_year": 2535,
+  "contributions_total": 3131,
+  "streak_current": 18,
   "streak_longest": 21,
   "stars": 30,
   "repos": 21,
@@ -9,29 +9,29 @@
   "since": 2021,
   "languages": [
     {
-      "name": "Jupyter Notebook",
-      "pct": 27.9
+      "name": "Python",
+      "pct": 27.6
     },
     {
-      "name": "Python",
-      "pct": 26.6
+      "name": "Jupyter Notebook",
+      "pct": 27.1
     },
     {
       "name": "TypeScript",
-      "pct": 16.6
+      "pct": 17.1
     },
     {
       "name": "JavaScript",
-      "pct": 8.9
+      "pct": 8.7
     },
     {
       "name": "CSS",
-      "pct": 6.0
+      "pct": 5.8
     },
     {
       "name": "PHP",
-      "pct": 5.4
+      "pct": 5.3
     }
   ],
-  "updated": "2026-12-12"
+  "updated": "2026-12-13"
 }
