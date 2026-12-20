@@ -1,20 +1,20 @@
 {
-  "contributions_year": 2558,
-  "contributions_total": 3164,
+  "contributions_year": 2564,
+  "contributions_total": 3170,
   "streak_current": 24,
   "streak_longest": 24,
   "stars": 30,
-  "repos": 22,
+  "repos": 21,
   "followers": 30,
   "since": 2021,
   "languages": [
     {
       "name": "Python",
-      "pct": 29.0
+      "pct": 29.3
     },
     {
       "name": "Jupyter Notebook",
-      "pct": 28.4
+      "pct": 28.2
     },
     {
       "name": "TypeScript",
@@ -33,5 +33,5 @@
       "pct": 3.5
     }
   ],
-  "updated": "2026-12-19"
+  "updated": "2026-12-20"
 }
